@@ -1,0 +1,21 @@
+# Default: Ignore Everything
+*
+ 
+# Exceptions: allow directories so Git can recurse into them
+!*/
+ 
+# Track project/source/documentation/image files
+!.gitignore
+!*.m
+!*.md
+!*.png
+ 
+# Optional MATLAB/Simulink files oh yeah
+!*.slx
+!*.mlx
+!*.fig
+!*.mat
+!*.csv
+ 
+# Ignore specific m-files
+Hydraulic_Force_Estimation.m
